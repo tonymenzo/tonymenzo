@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 200" role="img" aria-label="tooltrace">
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path stroke="#959595" stroke-width="4" d="M20 50H220M20 100H220M20 150H220"/>
+    <path stroke="#c86400" stroke-width="4" d="M72 50V100"/>
+    <path stroke="#de8028" stroke-width="4" d="M128 100V150"/>
+    <path stroke="#000" stroke-width="16" d="M32 50H72M150 50H204"/>
+    <path stroke="#c86400" stroke-width="16" d="M72 100H128"/>
+    <path stroke="#de8028" stroke-width="16" d="M128 150H160M190 150H206"/>
+  </g>
+</svg>

@@ -81,6 +81,19 @@ A number of my publications are accompanied by open-source software. Relevant re
     border: 1px solid #ccc;
   }
 
+  .project-text-strip .project-name {
+    font-size: 1.15em;
+    margin: 0;
+    line-height: 1.3;
+  }
+
+  .project-desc {
+    font-size: 0.85em;
+    font-weight: 600;
+    color: rgba(70, 70, 70, 1);
+    line-height: 1.35;
+  }
+
   .project-subtext-strip {
     max-width: 70%;
     margin-top: 0.3em;
@@ -176,12 +189,12 @@ A number of my publications are accompanied by open-source software. Relevant re
 
 <div class="project-container">
 
-  <div class="project-block" style="--thumb-scale: 0.55;" onclick="window.location.href='https://github.com/tonymenzo/heptapod'">
-    <img src="{{ './images/thumbnails/code/heptapod_logo.svg' | relative_url }}" alt="HEPTAPOD" style="transform: scale(0.7);">
-    <div class="project-top-text special-text">HEPTAPOD</div>
+  <div class="project-block" style="--thumb-scale: 0.697;" onclick="window.location.href='https://github.com/tonymenzo/heptapod'">
+    <img src="{{ './images/thumbnails/code/heptapod_logo.svg' | relative_url }}" alt="HEPTAPOD" style="transform: translate(-0.1%, 0.4%) scale(0.697);">
     <div class="project-overlay">
       <div class="project-text-strip">
-        HEP Toolkit for Agentic Planning, Orchestration, and Deployment
+        <div class="project-name special-text">HEPTAPOD</div>
+        <div class="project-desc">HEP Toolkit for Agentic Planning, Orchestration, and Deployment</div>
         <!-- <div class="project-roles">
           <span class="project-role">author</span>
           <span class="project-role">maintainer</span>
@@ -195,12 +208,54 @@ A number of my publications are accompanied by open-source software. Relevant re
     </div>
   </div>
 
-  <div class="project-block" style="--thumb-scale: 0.95;" onclick="window.location.href='https://github.com/tonymenzo/toolbench'">
-    <img src="{{ './images/thumbnails/code/toolbench_llp_allsystems.svg' | relative_url }}" alt="toolbench">
-    <div class="project-top-text special-text">toolbench</div>
+  <div class="project-block" style="--thumb-scale: 0.588;" onclick="window.location.href='https://github.com/tonymenzo/phenomaton'">
+    <img src="{{ './images/thumbnails/code/phenomaton_icon.svg' | relative_url }}" alt="Phenomaton" style="transform: translate(-0.0%, -0.0%) scale(0.588);">
     <div class="project-overlay">
       <div class="project-text-strip">
-        Benchmarking Agentic Tools and Harnesses
+        <div class="project-name special-text">Phenomaton</div>
+        <div class="project-desc">Engine for Autonomous Particle Phenomenology</div>
+      </div>
+      <div class="project-subtext-strip">
+        Based on:
+        <a href="https://arxiv.org/abs/2612.24004" onclick="event.stopPropagation()">2612.24004</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="project-block" style="--thumb-scale: 0.629;" onclick="window.location.href='https://github.com/tonymenzo/hylo'">
+    <img src="{{ './images/thumbnails/code/hylo_logo.svg' | relative_url }}" alt="hylo" style="transform: translate(-0.0%, -0.0%) scale(0.629);">
+    <div class="project-overlay">
+      <div class="project-text-strip">
+        <div class="project-name special-text">hylo</div>
+        <div class="project-desc">Agentic Functional Programming</div>
+      </div>
+      <div class="project-subtext-strip">
+        Based on:
+        <a href="https://arxiv.org/abs/2612.24004" onclick="event.stopPropagation()">2612.24004</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="project-block" style="--thumb-scale: 0.763;" onclick="window.location.href='https://github.com/tonymenzo/tooltrace'">
+    <img src="{{ './images/thumbnails/code/tooltrace_logo.svg' | relative_url }}" alt="tooltrace" style="transform: translate(-0.0%, -0.0%) scale(0.763);">
+    <div class="project-overlay">
+      <div class="project-text-strip">
+        <div class="project-name special-text">tooltrace</div>
+        <div class="project-desc">Provenance Traces of Agent Runs</div>
+      </div>
+      <div class="project-subtext-strip">
+        Based on:
+        <a href="https://arxiv.org/abs/2612.24004" onclick="event.stopPropagation()">2612.24004</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="project-block" style="--thumb-scale: 0.673;" onclick="window.location.href='https://github.com/tonymenzo/toolbench'">
+    <img src="{{ './images/thumbnails/code/toolbench_logo.svg' | relative_url }}" alt="toolbench" style="transform: translate(-0.0%, -0.0%) scale(0.673);">
+    <div class="project-overlay">
+      <div class="project-text-strip">
+        <div class="project-name special-text">toolbench</div>
+        <div class="project-desc">Benchmarking Agentic Tools and Harnesses</div>
         <!-- <div class="project-roles">
           <span class="project-role">author</span>
           <span class="project-role">maintainer</span>
@@ -213,12 +268,12 @@ A number of my publications are accompanied by open-source software. Relevant re
     </div>
   </div>
 
-  <div class="project-block" style="--thumb-scale: 1;" onclick="window.location.href='https://github.com/tonymenzo/hepbench'">
-    <img src="{{ './images/thumbnails/code/hepbench_forward_llp.svg' | relative_url }}" alt="hepbench">
-    <div class="project-top-text special-text">HEPBench</div>
+  <div class="project-block" style="--thumb-scale: 0.762;" onclick="window.location.href='https://github.com/tonymenzo/hepbench'">
+    <img src="{{ './images/thumbnails/code/hepbench_logo.svg' | relative_url }}" alt="hepbench" style="transform: translate(-0.0%, 1.1%) scale(0.762);">
     <div class="project-overlay">
       <div class="project-text-strip">
-        Agentic Benchmarks for High Energy Physics
+        <div class="project-name special-text">HEPBench</div>
+        <div class="project-desc">Agentic Benchmarks for High Energy Physics</div>
         <!-- <div class="project-roles">
           <span class="project-role">author</span>
           <span class="project-role">maintainer</span>
@@ -231,12 +286,12 @@ A number of my publications are accompanied by open-source software. Relevant re
     </div>
   </div>
 
-  <div class="project-block" style="--thumb-scale: 0.95;" onclick="window.location.href='https://github.com/alexr314/toolbase'">
-    <img src="{{ './images/thumbnails/code/toolbase_stack.svg' | relative_url }}" alt="toolbase">
-    <div class="project-top-text special-text">toolbase</div>
+  <div class="project-block" style="--thumb-scale: 0.630;" onclick="window.location.href='https://github.com/alexr314/toolbase'">
+    <img src="{{ './images/thumbnails/code/toolbase_logo.png' | relative_url }}" alt="toolbase" style="transform: translate(-0.0%, -0.0%) scale(0.630);">
     <div class="project-overlay">
       <div class="project-text-strip">
-        Package Manager for Agent Toolkits
+        <div class="project-name special-text">toolbase</div>
+        <div class="project-desc">Package Manager for Agent Toolkits</div>
         <!-- <div class="project-roles">
           <span class="project-role">co-author</span>
           <span class="project-role">maintainer</span>
@@ -252,10 +307,10 @@ A number of my publications are accompanied by open-source software. Relevant re
 
   <div class="project-block" style="--thumb-scale: 1;" onclick="window.location.href='https://github.com/orchestralAI/orchestral-ai'">
     <canvas class="orchestral-anim" aria-label="Orchestral logo animation"></canvas>
-    <div class="project-top-text special-text">Orchestral</div>
     <div class="project-overlay">
       <div class="project-text-strip">
-        Provider-Agnostic Agent Harness
+        <div class="project-name special-text">Orchestral</div>
+        <div class="project-desc">Provider-Agnostic Agent Harness</div>
         <!-- <div class="project-roles">
           <span class="project-role">contributor</span>
           <span class="project-role">maintainer</span>
@@ -324,12 +379,12 @@ A number of my publications are accompanied by open-source software. Relevant re
 {: .fw-700 .section-heading}
 
 <div class="project-container">
-  <div class="project-block" style="--thumb-scale: 0.9;" onclick="window.location.href='https://gitlab.com/uchep/mlhad'">
-    <img src="{{ './images/thumbnails/code/MLHAD_logo.svg' | relative_url }}" alt="MLHAD">
-    <div class="project-top-text special-text">MLHAD</div>
+  <div class="project-block" style="--thumb-scale: 0.657;" onclick="window.location.href='https://gitlab.com/uchep/mlhad'">
+    <img src="{{ './images/thumbnails/code/MLHAD_logo.svg' | relative_url }}" alt="MLHAD" style="transform: translate(-0.0%, -0.0%) scale(0.657);">
     <div class="project-overlay">
       <div class="project-text-strip">
-        Machine Learning for Hadronization
+        <div class="project-name special-text">MLHAD</div>
+        <div class="project-desc">Machine Learning for Hadronization</div>
       </div>
       <div class="project-subtext-strip">
         Based on:
@@ -347,10 +402,10 @@ A number of my publications are accompanied by open-source software. Relevant re
 
   <div class="project-block" style="--thumb-scale: 1;" onclick="window.location.href='https://github.com/tonymenzo/RSA'">
     <img src="{{ './images/thumbnails/code/multiplicity.pdf' | relative_url }}" alt="RSA">
-    <div class="project-top-text special-text">RSA</div>
     <div class="project-overlay">
       <div class="project-text-strip">
-        Rejection Sampling with Autodifferentiation
+        <div class="project-name special-text">RSA</div>
+        <div class="project-desc">Rejection Sampling with Autodifferentiation</div>
       </div>
       <div class="project-subtext-strip">
         Based on:
@@ -361,10 +416,10 @@ A number of my publications are accompanied by open-source software. Relevant re
 
   <div class="project-block" style="--thumb-scale: 1.1;" onclick="window.location.href='https://github.com/adamdddave/emd4cpv'">
     <img src="{{ './images/thumbnails/code/gaussian_flow_q_0.1.png' | relative_url }}" alt="EMD4CPV">
-    <div class="project-top-text special-text">EMD4CPV</div>
     <div class="project-overlay">
       <div class="project-text-strip">
-        Earth Mover's Distance for CP Violation
+        <div class="project-name special-text">EMD4CPV</div>
+        <div class="project-desc">Earth Mover's Distance for CP Violation</div>
       </div>
       <div class="project-subtext-strip">
         Based on:
@@ -375,10 +430,10 @@ A number of my publications are accompanied by open-source software. Relevant re
 
   <div class="project-block" style="--thumb-scale: 1;" onclick="window.location.href='https://github.com/Berkeley-Electroweak-Physics/MuonBridge'">
     <img src="{{ './images/thumbnails/code/WET_NRET_matching.svg' | relative_url }}" alt="MuonBridge">
-    <div class="project-top-text special-text">MuonBridge</div>
     <div class="project-overlay">
       <div class="project-text-strip">
-        EFT tower for &mu; &rarr; e conversion
+        <div class="project-name special-text">MuonBridge</div>
+        <div class="project-desc">EFT tower for &mu; &rarr; e conversion</div>
       </div>
       <div class="project-subtext-strip">
         Based on:
@@ -396,10 +451,10 @@ Contributed tutorials on Monte Carlo event generation.
 <div class="project-container">
   <div class="project-block" style="--thumb-scale: 1;" onclick="window.location.href='https://gitlab.com/mcgen-ct/tutorials'">
     <img src="{{ './images/thumbnails/code/fakelogo.png' | relative_url }}" alt="MCgen">
-    <div class="project-top-text special-text">MCgen</div>
     <div class="project-overlay">
       <div class="project-text-strip">
-        MCgen - Monte Carlo Event Generation Tutorials
+        <div class="project-name special-text">MCgen</div>
+        <div class="project-desc">Monte Carlo Event Generation Tutorials</div>
         <!-- <div class="project-roles">
           <span class="project-role">contributor</span>
         </div> -->
