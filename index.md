@@ -135,6 +135,16 @@ More specifically, I'm currently thinking about agentic systems for phenomenolog
 </style>
 
 <div class="project-container">
+  <a href="https://arxiv.org/abs/2612.24004" class="project-block" style="--thumb-scale: 1;">
+    <img src="{{ './images/thumbnails/phenomaton_harness.svg' | relative_url }}" alt="Phenomaton harness schematic">
+    <div class="project-top-text special-text">2612.24004</div>
+    <div class="project-overlay">
+      <div class="project-text-strip">
+        Phenomaton: an engine for autonomous particle phenomenology
+      </div>
+    </div>
+  </a>
+
   <a href="https://arxiv.org/abs/2610.28505" class="project-block" style="--thumb-scale: 0.9;">
     <img src="{{ './images/thumbnails/ai_theory_blueprint.svg' | relative_url }}" alt="ai_theory_blueprint">
     <div class="project-top-text special-text">2610.28505</div>

@@ -97,6 +97,10 @@ permalink: docs/presentations
 
 <ul class="talk-list">
   <li>
+    <div class="talk-title"><a href="{{ '/presentations/[Menzo]HEPTABench.pdf' | relative_url }}">HEPTABench</a><span class="invited-star">&#9733;</span></div>
+    <div class="talk-meta">HEP AmSC IDA &mdash; Science update &mdash; December 8, 2026</div>
+  </li>
+  <li>
     <div class="talk-title"><a href="{{ '/presentations/[Menzo]HarnessHEPineering.pdf' | relative_url }}">Harness HEPineering</a></div>
     <div class="talk-meta">Agentic AI in HEP Workshop @ FNAL LPC &mdash; September 11, 2026</div>
   </li>

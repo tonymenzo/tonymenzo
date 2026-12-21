@@ -13,6 +13,10 @@ on:
   # Allows you to run this workflow manually from the Actions tab
   workflow_dispatch:
 
+  # Monthly rebuild, so the Archaeology page picks up new history
+  schedule:
+    - cron: "0 6 1 * *"
+
 # Sets permissions of the GITHUB_TOKEN to allow deployment to GitHub Pages
 permissions:
   contents: read
@@ -40,6 +44,46 @@ jobs:
       - name: Setup Pages
         id: pages
         uses: actions/configure-pages@v5
+
+      # Archaeology: regenerate assets/archaeology/strata.json from the repos in
+      # _archaeology/config.json. Needs the repository variable ARCHAEOLOGY_TOOL
+      # (owner/name of the extraction tool). If it is unset, or any step fails,
+      # the site is built with the strata.json already committed.
+      - name: Checkout archaeology tool
+        id: arch-tool
+        if: vars.ARCHAEOLOGY_TOOL != ''
+        continue-on-error: true
+        uses: actions/checkout@v4
+        with:
+          repository: ${{ vars.ARCHAEOLOGY_TOOL }}
+          path: .archaeology-tool
+      - name: Setup Python
+        if: steps.arch-tool.outcome == 'success'
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Restore archaeology clones and cache
+        if: steps.arch-tool.outcome == 'success'
+        uses: actions/cache@v4
+        with:
+          path: |
+            .archaeology-tool/.repos
+            .archaeology-tool/.cache
+          key: archaeology-${{ github.run_id }}
+          restore-keys: archaeology-
+      - name: Refresh archaeology data
+        if: steps.arch-tool.outcome == 'success'
+        continue-on-error: true
+        env:
+          # read-only token for private repos in _archaeology/config.json
+          ARCHAEOLOGY_TOKEN: ${{ secrets.ARCHAEOLOGY_TOKEN }}
+        run: |
+          if [ -n "$ARCHAEOLOGY_TOKEN" ]; then
+            git config --global url."https://x-access-token:${ARCHAEOLOGY_TOKEN}@github.com/orchestralAI/orchestral-core".insteadOf "https://github.com/orchestralAI/orchestral-core"
+          fi
+          # a repo that can't be read keeps its committed chart (export --keep)
+          python .archaeology-tool/extract.py --config _archaeology/config.json --data .archaeology-data --jobs 4 || echo "some repos failed"
+          python .archaeology-tool/export.py --names --keep --data .archaeology-data --out assets/archaeology/strata.json
       - name: Build with Jekyll
         # Outputs to the './_site' directory by default
         run: bundle exec jekyll build --baseurl "${{ steps.pages.outputs.base_path }}"
