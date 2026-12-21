@@ -401,7 +401,7 @@ A number of my publications are accompanied by open-source software. Relevant re
   </div>
 
   <div class="project-block" style="--thumb-scale: 1;" onclick="window.location.href='https://github.com/tonymenzo/RSA'">
-    <img src="{{ './images/thumbnails/code/multiplicity.pdf' | relative_url }}" alt="RSA">
+    <img src="{{ './images/thumbnails/code/multiplicity.svg' | relative_url }}" alt="RSA">
     <div class="project-overlay">
       <div class="project-text-strip">
         <div class="project-name special-text">RSA</div>
