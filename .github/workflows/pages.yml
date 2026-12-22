@@ -48,7 +48,9 @@ jobs:
       # Archaeology: regenerate assets/archaeology/strata.json from the repos in
       # _archaeology/config.json. Needs the repository variable ARCHAEOLOGY_TOOL
       # (owner/name of the extraction tool). If it is unset, or any step fails,
-      # the site is built with the strata.json already committed.
+      # the site is built with the strata.json already committed. The tool is
+      # pinned to a commit so a change there can't reach the build (or the
+      # ARCHAEOLOGY_TOKEN) until the pin is bumped here.
       - name: Checkout archaeology tool
         id: arch-tool
         if: vars.ARCHAEOLOGY_TOOL != ''
@@ -57,6 +59,7 @@ jobs:
         with:
           repository: ${{ vars.ARCHAEOLOGY_TOOL }}
           path: .archaeology-tool
+          ref: 7e8b1743c1ddb1ad471369a137fda80585ab486b # trowel main, MIT license
       - name: Setup Python
         if: steps.arch-tool.outcome == 'success'
         uses: actions/setup-python@v5
