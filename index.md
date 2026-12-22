@@ -135,6 +135,16 @@ More specifically, I'm currently thinking about agentic systems for phenomenolog
 </style>
 
 <div class="project-container">
+  <a href="https://arxiv.org/abs/2612.31467" class="project-block" style="--thumb-scale: 1;">
+    <img src="{{ './images/thumbnails/fram_profiled_map.png' | relative_url }}" alt="FRAM profiled test-statistic map for the Pythia 8 flavor parameters">
+    <div class="project-top-text special-text">2612.31467</div>
+    <div class="project-overlay">
+      <div class="project-text-strip">
+        The FRAM method: frequentist parameter uncertainties via reweighting, applied to hadronization flavor
+      </div>
+    </div>
+  </a>
+
   <a href="https://arxiv.org/abs/2612.24004" class="project-block" style="--thumb-scale: 1;">
     <img src="{{ './images/thumbnails/phenomaton_harness.svg' | relative_url }}" alt="Phenomaton harness schematic">
     <div class="project-top-text special-text">2612.24004</div>
